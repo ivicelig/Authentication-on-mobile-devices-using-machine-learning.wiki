@@ -1,4 +1,3 @@
-Welcome to the Authentication-on-mobile-devices-using-machine-learning wiki!
 
 Usage Info:
 Install application, and activate CKeyboard custom keyboard in settings.
