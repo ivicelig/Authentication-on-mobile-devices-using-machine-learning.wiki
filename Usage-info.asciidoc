@@ -1,1 +1,3 @@
-# Notes
+Usage Info: Install application, and activate CKeyboard custom keyboard in settings.
+### Notes
+Graphs that are shown in tab summary are, in this case, are made only for words that have 6 letters.
