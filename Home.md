@@ -1,3 +1,1 @@
-
-Usage Info:
-Install application, and activate CKeyboard custom keyboard in settings.
+Welcome to wiki page of this project.
