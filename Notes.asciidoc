@@ -1,0 +1,1 @@
+Graphs that are shown in tab summary are, in this case, are made only for words that have 6 letters.
